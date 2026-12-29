@@ -10,7 +10,7 @@ Scripts, notebooks, and methods for the SAMBAR study from the Ramani and Mattiro
 |---|---|
 | `Model_Training/` | Step 0: notebook, environment file and README for training the methylation and accessibility models from control samples ([README](Model_Training/README.md)) |
 | `main_processing/` | Initial sample processing and replication assignment for PacBio Sequel II data |
-| `revio_processing/` | Steps 1 to 7 for PacBio Revio data: demultiplexing and alignment, methylation and accessibility calls, replication assignment, and IDLI input file generation ([README](revio_processing/README_Steps1-7.md)) |
+| `revio_processing/` | Steps 1 to 7 for PacBio Revio data: demultiplexing and alignment, methylation and accessibility calls, replication assignment, and IDLI input file generation ([README](revio_processing/README.md)) |
 | `downstream_analyses/` | Additional analyses covering both sequencing iterations |
 
 The trained models are on FigShare, so you can run the processing steps without re-training.

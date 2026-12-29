@@ -8,7 +8,7 @@ Scripts for taking PacBio Revio CCS reads from a sequencing run to single-molecu
 | 2 | `Step2_callMethylation_NN-HMM_perSample-forRevio.py` | Predicts methylation at every A/T with the trained SVD, NN and mixture models, then calls accessibility with the HMM |
 | 3 | `Step3_getResiduals_forBrdUclustering-forRevio.py` | Extracts IPDs for all four bases on both strands and computes residuals with the per-base, per-strand models |
 | 4 | `Step4_BrdUclustering_origin-forRevio.py` | Clusters molecules by their residuals across the origin region to find BrdU-labeled molecules |
-| 5 | `Step5_BrdUclustering_metadata_perorigin-forRevio.py` | You assign clusters to BrdU yes/no and strand; writes per-read tables |
+| 5 | `Step5_BrdUclustering_metadata_origin-forRevio.py` | You assign clusters to BrdU yes/no and strand; writes per-read tables |
 | 6 | `Step6_getResiduals_perCluster-forRevio.py` | Groups residuals by cluster for each sample |
 | 7 | `Step7_variedt_forIDLI-forRevio.py` | Re-runs the HMM from Step 2 on all molecules at several transition rates (t), for IDLI |
 
